@@ -1,5 +1,3 @@
-## Desafios e Estratégias de Controle da Qualidade do Ar em Regiões Metropolitanas
-
 **Analisado por Eric dos Santos**
 
 O artigo de Silva e Pimentel (2017) aborda a complexidade de gerenciar a qualidade do ar nas Regiões Metropolitanas (RMs) brasileiras, focando nos fatores que ampliam o problema da poluição atmosférica, especialmente nas grandes cidades como São Paulo. Os autores identificam que o crescimento desordenado e a concentração de fontes de emissão – incluindo veículos e indústrias – contribuem para um aumento significativo de poluentes como partículas inaláveis (PI) e ozônio (O₃). O problema analisado, portanto, é a necessidade de estratégias efetivas para controlar a poluição do ar nas RMs, que são centros de alta densidade populacional e de atividades intensivas em emissões (Silva e Pimentel, 2017).
