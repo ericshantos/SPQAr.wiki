@@ -1,4 +1,4 @@
-### Revisado por Cleisson Alves de Lima
+**Revisado por Cleisson Alves de Lima**
 
 Com as altas temperaturas, ar seco e de baixa qualidade, indústrias, carros e queimadas, o ar se enche de partículas prejudiciais, aumentando os riscos de problemas respiratórios e até de mortes de várias pessoas. Um dos métodos para monitorar essa poluição é por meio de sensores. No entanto, os custos de equipamentos precisos, capazes de detectar níveis de partículas nocivas com boa precisão, são muito elevados. Diante desse desafio, a Universidade de Brasília desenvolveu uma solução de monitoramento com sensores de baixo custo, que possibilita o acesso a dados ambientais de maneira mais acessível e eficiente, especialmente para áreas que carecem de infraestrutura de monitoramento tradicional.
 
